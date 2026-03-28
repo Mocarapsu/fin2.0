@@ -3,8 +3,7 @@ const { v4: uuidv4 } = require('uuid');
 const db = require('../db');
 
 // Inicializamos Stripe con tu llave secreta de prueba
-const stripe = require('stripe')('sk_test_51TEVsvKSE4aN9rZshuZRXrymaTV65Y0QmJqDcq3zcUoX0sWrTDhu9Aos94hoEgbjhrUE92Hde09ZErrXJu2kBdIm00C2ilGbKS'); 
-
+const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 // ==========================================
 // 1. OBTENER CATÁLOGO DE SERVICIOS
 // ==========================================
